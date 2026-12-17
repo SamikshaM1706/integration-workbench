@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "users_found": 12,
+  "events_counted": 50,
+  "retries": 1,
+  "non_get_attempted": false,
+  "dry_run_records": 62,
+  "completed_at": "2026-12-17T05:48:03.272667+00:00"
+}
